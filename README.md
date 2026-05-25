@@ -1,6 +1,6 @@
 # AI-Powered Financial Document Management System
 
-This project implements the assignment as a FastAPI backend for financial document management with JWT authentication, RBAC, document upload/search, and a RAG pipeline.
+This project implements the assignment as a FastAPI backend for financial document management with JWT authentication, document upload/search, and a RAG pipeline.
 
 ## Features
 
